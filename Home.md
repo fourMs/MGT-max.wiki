@@ -1,4 +1,4 @@
-The Musical Gestures Toolbox for Max consists of a number of components and modules (with a GUI).
+The [Musical Gestures Toolbox for Max](https://github.com/fourMs/MGT-max) consists of a number of components and modules (with a GUI).
 
 ## Components
 
